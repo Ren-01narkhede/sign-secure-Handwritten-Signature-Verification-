@@ -1,0 +1,21 @@
+cat > .gitignore <<EOL
+# --- Node / React ---
+node_modules/
+build/
+dist/
+.env
+.env.local
+
+# --- Spring Boot / Java ---
+target/
+*.class
+*.jar
+*.war
+*.log
+.idea/
+*.iml
+
+# --- System files ---
+.DS_Store
+Thumbs.db
+EOL
